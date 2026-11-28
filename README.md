@@ -28,18 +28,6 @@ The application is being developed using Flutter and Dart, with Firebase planned
 | Firebase | Planned backend integration |
 | Material Design | User interface |
 
-## 📱 Screenshots
-
-Add your application screenshots here after creating the screens.
-
-```text
-screenshots/
-├── home_screen.png
-├── service_list.png
-├── booking_screen.png
-└── profile_screen.png
-```
-
 ## 🚀 Getting Started
 
 ### 1. Clone the Repository
